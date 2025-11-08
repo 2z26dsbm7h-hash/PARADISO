@@ -1,0 +1,86 @@
+:root{
+  --bg:#ffffff;
+  --text:#0b0b0b;
+  --muted:#666;
+  --accent:#000;
+  --card-bg:#fff;
+  --max-w:1000px;
+  font-size:16px;
+}
+*{box-sizing:border-box}
+body{
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--text);
+  margin:0;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+.hero{
+  text-align:center;
+  padding:48px 16px 24px;
+  background:#111;
+  color:#fff;
+}
+.hero-logo{
+  max-width:260px;
+  width:60%;
+  height:auto;
+  opacity:0.95;
+  margin-bottom:12px;
+}
+.hero h1{
+  margin:6px 0 0;
+  letter-spacing:2px;
+  font-weight:700;
+}
+.tagline{opacity:0.9;margin:8px 0 0;font-size:0.95rem}
+
+.container{
+  max-width:var(--max-w);
+  margin:28px auto;
+  padding:0 18px;
+}
+.card{
+  background:var(--card-bg);
+  padding:20px;
+  margin-bottom:18px;
+  border-radius:8px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.05);
+}
+.product{
+  display:flex;
+  gap:20px;
+  align-items:flex-start;
+  flex-wrap:wrap;
+}
+.product-media{flex:1 1 420px; text-align:center}
+.product-media img{
+  max-width:100%;
+  height:auto;
+  border-radius:4px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+.swatches{margin-top:10px;display:flex;gap:8px;justify-content:center}
+.swatch{
+  border:1px solid #ddd;
+  padding:8px 12px;
+  background:#fff;
+  cursor:pointer;
+  border-radius:6px;
+}
+.product-info{flex:1 1 320px}
+.price{font-size:1.6rem;font-weight:700;margin:6px 0}
+.desc{color:var(--muted)}
+label{display:block;margin-top:12px;font-weight:600}
+select,input[type="number"]{width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid #ddd}
+.buy-actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.btn{padding:10px 18px;border-radius:8px;border:1px solid #111;background:transparent;cursor:pointer}
+.btn.primary{background:#111;color:#fff;border-color:#111}
+.note{color:var(--muted);margin-top:12px;font-size:0.9rem}
+
+.footer{text-align:center;padding:18px 6px;color:#666;font-size:0.9rem}
+@media(max-width:780px){
+  .product{flex-direction:column}
+  .hero-logo{width:45%}
+}

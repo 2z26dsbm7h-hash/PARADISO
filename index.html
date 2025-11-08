@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PARADISO ROOM — AWAKENING Tee</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <img src="design t shirt next week.png" alt="PARADISO ROOM logo/design" class="hero-logo">
+    <h1>PARADISO ROOM</h1>
+    <p class="tagline">Awakening — minimal streetwear exploring the divine and the human.</p>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p><strong>PARADISO ROOM</strong> explores the tension between the divine and the human — a blend of art, emotion, and reflection. The <em>Awakening</em> tee represents rebirth and clarity, crafted on premium cotton and available in White and Crème.</p>
+    </section>
+
+    <section id="product" class="card product">
+      <div class="product-media">
+        <!-- main product image -->
+        <img id="productImage" src="IMG_3394.jpg" alt="Awakening Tee - Crème" />
+        <div class="swatches">
+          <button class="swatch" data-color="Crème" data-src="IMG_3394.jpg">Crème</button>
+          <button class="swatch" data-color="White" data-src="design t shirt next week.png">White</button>
+        </div>
+      </div>
+
+      <div class="product-info">
+        <h2>AWAKENING Tee</h2>
+        <p class="price">$35.00</p>
+        <p class="desc">Premium cotton tee featuring an expressive screen-printed artwork and the PARADISO ROOM signature. Available in White and Crème.</p>
+
+        <label for="size">Size</label>
+        <select id="size">
+          <option>S</option><option>M</option><option>L</option><option>XL</option>
+        </select>
+
+        <label for="qty">Quantity</label>
+        <input id="qty" type="number" min="1" value="1" />
+
+        <div class="buy-actions">
+          <!-- PayPal Buy Now form (replace business= with your PayPal email) -->
+          <form target="_blank" action="https://www.paypal.com/cgi-bin/webscr" method="post" id="paypalForm">
+            <input type="hidden" name="cmd" value="_xclick">
+            <!-- TODO: replace business with your PayPal email -->
+            <input type="hidden" name="business" value="YOUR_PAYPAL_EMAIL@example.com">
+            <input type="hidden" name="currency_code" value="USD">
+            <input type="hidden" name="item_name" id="item_name" value="AWAKENING Tee - Crème">
+            <input type="hidden" name="amount" id="item_amount" value="35.00">
+            <input type="hidden" name="quantity" id="item_quantity" value="1">
+            <button type="submit" class="btn primary">Buy Now</button>
+          </form>
+
+          <!-- Placeholder Stripe button (server required) -->
+          <button id="stripeBtn" class="btn" onclick="alert('Stripe Checkout requires a merchant account and server. See README to connect.');">
+            Buy with Card (Stripe)
+          </button>
+        </div>
+
+        <p class="note">Orders will ship within 3–7 business days. For wholesale or inquiries: <a href="mailto:hello@paradisoroom.com">hello@paradisoroom.com</a></p>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Follow us on Instagram: <a href="https://instagram.com">@paradisoroom</a> — or email <a href="mailto:hello@paradisoroom.com">hello@paradisoroom.com</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; PARADISO ROOM · Awakening Tee · All rights reserved</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
